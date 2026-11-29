@@ -8,7 +8,8 @@
 - 사용자와는 한국어로 소통한다. 코딩 초보자이므로 설명은 쉽게 한다.
 
 ## 계정 / 연결 상태 (완료)
-- GitHub: `ha-00o/portfolio` (기본 브랜치 `main`). 현재 README.md와 이 파일만 있다.
+- GitHub: `ha-00o/portfolio` (기본 브랜치 `main`). `main`에는 README.md와 이 파일만 있다.
+  - **Next.js 뼈대와 헤더는 `claude/nextjs-header` 브랜치에 있다.** 이 브랜치에서 이어서 작업한다. `main`에 합치면 실제 사이트에 배포된다(합치기 전에 사용자 확인).
 - Vercel: 위 저장소와 연결 완료. `main`에 push하면 자동 배포된다.
   - 주소: https://portfolio-theta-nine-rflyde6apv.vercel.app/
 - Supabase: 아직 사용하지 않는다. 나중에 문의 폼, 관리자 업로드 같은 기능이 필요할 때 연결한다.
@@ -51,8 +52,24 @@
 - [ ] 덩쿨잎 이미지(투명 배경)
 - [ ] 각 섹션에서 오른쪽 상단에 띄울 제목 문구: 사용자가 PDF를 준 뒤 알려주기로 했다.
 
+## 현재 구현 상태 (`claude/nextjs-header` 브랜치)
+- Next.js 15 (App Router) + TypeScript. 스타일은 일반 CSS / CSS Modules (Tailwind 없음).
+  - 실행: `npm install` 후 `npm run dev` → http://localhost:3000
+- 폰트: 마루부리(Light 300, Bold 700, OFL). `app/fonts/`에 woff2로 넣고 `next/font/local`로 사용한다.
+- 헤더: `components/Header.tsx`, `components/Header.module.css` — Figma 값(22px, 높이 57px, 간격 89px, 초록 `#587642`, 드롭다운 140px·반투명 흰색)을 반영했고, 화면이 작으면 비율대로 줄어든다.
+  - 드롭다운: 마우스 hover로 열림, 휴대폰은 탭으로 열림. 항목 hover 시 초록색(디자인에 없던 부분, 임의로 정함).
+  - 휴대폰(640px 이하)에서는 로고를 숨긴다.
+  - 오른쪽 제목: 홈에서는 IntersectionObserver로 섹션을 감지, 상세 페이지에서는 프로젝트 제목.
+- **글자/제목/프로젝트 이름은 `lib/content.ts` 한 곳에서 관리한다.**
+  - 홈 섹션 id: `cover`, `about`(표지 설명), `profile`, `index`(목차)
+  - 상세 페이지 주소는 임시로 `/projects/stem-1` ~ `stem-4`. 이름이 정해지면 바꾼다.
+- 홈(`app/page.tsx`)과 상세(`app/projects/[slug]/page.tsx`)는 지금 회색 임시 칸(`.placeholder`)이다. PDF 이미지로 바꿔야 한다.
+  - 이미지에는 전역 클래스 `.page-image`(너비 100%)를 쓴다.
+
 ## 다음 할 일
-1. 사용자의 로컬 폴더에 이 저장소를 내려받아 작업한다(`git clone https://github.com/ha-00o/portfolio`).
-2. PDF를 받으면 페이지별 이미지로 변환해서 `public/`에 넣는다.
-3. Next.js 뼈대를 만들고, 헤더, 홈 섹션, 제목 연동 순서로 구현한다.
-4. push해서 Vercel 주소에서 확인한다.
+1. 사용자가 `pdf/` 폴더에 PDF를 넣는다. 원본 PDF를 저장소에 올릴지는 사용자에게 물어본다.
+2. PDF를 페이지별 고해상도 이미지(WebP)로 변환해서 `public/`에 넣는다 (예: `public/pages/home/01.webp`).
+3. 임시 칸을 이미지로 교체하고, 각 페이지가 어느 섹션인지 사용자와 맞춘다.
+4. 목차 이미지 위에 투명 링크(항목 제목, 덩쿨잎)를 겹친다.
+5. 섹션별 헤더 제목 문구를 받아 `lib/content.ts`에 반영한다.
+6. push해서 Vercel 미리보기로 확인하고, 사용자가 좋다고 하면 `main`에 합친다.
