@@ -1,0 +1,314 @@
+{
+ "home": {
+  "width": 1920.0,
+  "height": 1423.06005859375,
+  "slices": [
+   {
+    "src": "/home/home/00",
+    "w": 2880,
+    "h": 2135,
+    "y": 0.0
+   }
+  ]
+ },
+ "about": {
+  "width": 1920.0,
+  "height": 1080.0,
+  "slices": [
+   {
+    "src": "/home/about/00",
+    "w": 2880,
+    "h": 1620,
+    "y": 0.0
+   }
+  ]
+ },
+ "profile": {
+  "width": 1920.0,
+  "height": 1080.0,
+  "slices": [
+   {
+    "src": "/home/profile/00",
+    "w": 2880,
+    "h": 1620,
+    "y": 0.0
+   }
+  ]
+ },
+ "index": {
+  "width": 1920.0,
+  "height": 1080.0,
+  "slices": [
+   {
+    "src": "/home/index/00",
+    "w": 2880,
+    "h": 1620,
+    "y": 0.0
+   }
+  ]
+ },
+ "medi-for-u": {
+  "width": 1920.0,
+  "height": 41392.0,
+  "slices": [
+   {
+    "src": "/projects/medi-for-u/00",
+    "w": 2880,
+    "h": 5253,
+    "y": 0.0
+   },
+   {
+    "src": "/projects/medi-for-u/01",
+    "w": 2880,
+    "h": 5061,
+    "y": 0.08461
+   },
+   {
+    "src": "/projects/medi-for-u/02",
+    "w": 2880,
+    "h": 5055,
+    "y": 0.16612
+   },
+   {
+    "src": "/projects/medi-for-u/03",
+    "w": 2880,
+    "h": 5064,
+    "y": 0.24754
+   },
+   {
+    "src": "/projects/medi-for-u/04",
+    "w": 2880,
+    "h": 4743,
+    "y": 0.3291
+   },
+   {
+    "src": "/projects/medi-for-u/05",
+    "w": 2880,
+    "h": 4905,
+    "y": 0.40549
+   },
+   {
+    "src": "/projects/medi-for-u/06",
+    "w": 2880,
+    "h": 5148,
+    "y": 0.48449
+   },
+   {
+    "src": "/projects/medi-for-u/07",
+    "w": 2880,
+    "h": 4863,
+    "y": 0.5674
+   },
+   {
+    "src": "/projects/medi-for-u/08",
+    "w": 2880,
+    "h": 4707,
+    "y": 0.64573
+   },
+   {
+    "src": "/projects/medi-for-u/09",
+    "w": 2880,
+    "h": 4362,
+    "y": 0.72154
+   },
+   {
+    "src": "/projects/medi-for-u/10",
+    "w": 2880,
+    "h": 3549,
+    "y": 0.7918
+   },
+   {
+    "src": "/projects/medi-for-u/11",
+    "w": 2880,
+    "h": 4878,
+    "y": 0.84896
+   },
+   {
+    "src": "/projects/medi-for-u/12",
+    "w": 2880,
+    "h": 4500,
+    "y": 0.92752
+   }
+  ]
+ },
+ "korean-consumer": {
+  "width": 1948.0,
+  "height": 57869.0,
+  "slices": [
+   {
+    "src": "/projects/korean-consumer/00",
+    "w": 2880,
+    "h": 4202,
+    "y": 0.0
+   },
+   {
+    "src": "/projects/korean-consumer/01",
+    "w": 2880,
+    "h": 5134,
+    "y": 0.04911
+   },
+   {
+    "src": "/projects/korean-consumer/02",
+    "w": 2880,
+    "h": 4617,
+    "y": 0.10911
+   },
+   {
+    "src": "/projects/korean-consumer/03",
+    "w": 2880,
+    "h": 4247,
+    "y": 0.16306
+   },
+   {
+    "src": "/projects/korean-consumer/04",
+    "w": 2880,
+    "h": 5078,
+    "y": 0.21269
+   },
+   {
+    "src": "/projects/korean-consumer/05",
+    "w": 2880,
+    "h": 4694,
+    "y": 0.27203
+   },
+   {
+    "src": "/projects/korean-consumer/06",
+    "w": 2880,
+    "h": 4942,
+    "y": 0.32688
+   },
+   {
+    "src": "/projects/korean-consumer/07",
+    "w": 2880,
+    "h": 4483,
+    "y": 0.38463
+   },
+   {
+    "src": "/projects/korean-consumer/08",
+    "w": 2880,
+    "h": 5241,
+    "y": 0.43702
+   },
+   {
+    "src": "/projects/korean-consumer/09",
+    "w": 2880,
+    "h": 3413,
+    "y": 0.49826
+   },
+   {
+    "src": "/projects/korean-consumer/10",
+    "w": 2880,
+    "h": 5320,
+    "y": 0.53815
+   },
+   {
+    "src": "/projects/korean-consumer/11",
+    "w": 2880,
+    "h": 5324,
+    "y": 0.60032
+   },
+   {
+    "src": "/projects/korean-consumer/12",
+    "w": 2880,
+    "h": 5323,
+    "y": 0.66253
+   },
+   {
+    "src": "/projects/korean-consumer/13",
+    "w": 2880,
+    "h": 4682,
+    "y": 0.72474
+   },
+   {
+    "src": "/projects/korean-consumer/14",
+    "w": 2880,
+    "h": 5320,
+    "y": 0.77945
+   },
+   {
+    "src": "/projects/korean-consumer/15",
+    "w": 2880,
+    "h": 5324,
+    "y": 0.84163
+   },
+   {
+    "src": "/projects/korean-consumer/16",
+    "w": 2880,
+    "h": 5323,
+    "y": 0.90383
+   },
+   {
+    "src": "/projects/korean-consumer/17",
+    "w": 2880,
+    "h": 2906,
+    "y": 0.96604
+   }
+  ]
+ },
+ "design-dept": {
+  "width": 1920.0,
+  "height": 17782.8984375,
+  "slices": [
+   {
+    "src": "/projects/design-dept/00",
+    "w": 2880,
+    "h": 5370,
+    "y": 0.0
+   },
+   {
+    "src": "/projects/design-dept/01",
+    "w": 2880,
+    "h": 4266,
+    "y": 0.20132
+   },
+   {
+    "src": "/projects/design-dept/02",
+    "w": 2880,
+    "h": 5208,
+    "y": 0.36125
+   },
+   {
+    "src": "/projects/design-dept/03",
+    "w": 2880,
+    "h": 4050,
+    "y": 0.55649
+   },
+   {
+    "src": "/projects/design-dept/04",
+    "w": 2880,
+    "h": 2472,
+    "y": 0.70832
+   },
+   {
+    "src": "/projects/design-dept/05",
+    "w": 2880,
+    "h": 5309,
+    "y": 0.80099
+   }
+  ]
+ },
+ "graphic-designs": {
+  "width": 1920.0,
+  "height": 6629.0,
+  "slices": [
+   {
+    "src": "/projects/graphic-designs/00",
+    "w": 2880,
+    "h": 4533,
+    "y": 0.0
+   },
+   {
+    "src": "/projects/graphic-designs/01",
+    "w": 2880,
+    "h": 3972,
+    "y": 0.45588
+   },
+   {
+    "src": "/projects/graphic-designs/02",
+    "w": 2880,
+    "h": 1439,
+    "y": 0.85533
+   }
+  ]
+ }
+}
