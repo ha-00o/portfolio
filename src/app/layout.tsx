@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
 import Header from "@/components/Header";
+import PageArrows from "@/components/PageArrows";
 import { TitleProvider } from "@/components/TitleContext";
 import "./globals.css";
 
@@ -33,6 +34,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <TitleProvider>
           <Header />
           <main>{children}</main>
+          <PageArrows />
         </TitleProvider>
       </body>
     </html>

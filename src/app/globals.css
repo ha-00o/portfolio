@@ -126,6 +126,28 @@ main { padding-top: var(--header-h); }
   .dropdown__menu, .dropdown.is-open .dropdown__menu { transform: none; transition: none; }
 }
 
+/* ---------- (테스트) 아래 양옆 이전/다음 화살표 ---------- */
+/* 시선을 끌지 않게: 지름 40px, 얇은 회색 테두리, 반투명 */
+.page-arrow {
+  position: fixed;
+  bottom: 24px;
+  z-index: 40;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: #555;
+  background: rgba(255, 255, 255, 0.6);
+  border: 1px solid rgba(0, 0, 0, 0.15);
+  opacity: 0.55;
+  transition: opacity 0.2s ease, color 0.2s ease;
+}
+.page-arrow:hover, .page-arrow:focus-visible { opacity: 1; color: var(--c-green); }
+.page-arrow--prev { left: var(--header-pad); }
+.page-arrow--prev svg { transform: scaleX(-1); }
+.page-arrow--next { right: var(--header-pad); }
+
 /* ---------- 페이지 이미지 ---------- */
 .page-images { display: flex; flex-direction: column; }
 .page-img {
