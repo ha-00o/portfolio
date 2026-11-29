@@ -16,9 +16,15 @@ const maruBuri = localFont({
   variable: "--font-serif",
 });
 
+// 링크를 공유했을 때 미리보기에는 제목 'Ha.0's Portfolio' 와 end.pdf 이미지만 뜨게 한다 (설명 문구 없음).
+// 미리보기 이미지는 같은 폴더의 opengraph-image.jpg / twitter-image.jpg 가 자동으로 쓰인다.
+const SITE_TITLE = "Ha.0's Portfolio";
+
 export const metadata: Metadata = {
-  title: "Ha.0's Portfolio",
-  description: "덩굴처럼 생장하는 디자이너, 조하영의 UX/UI 포트폴리오",
+  metadataBase: new URL("https://portfolio-theta-nine-rflyde6apv.vercel.app"),
+  title: SITE_TITLE,
+  openGraph: { title: SITE_TITLE, type: "website" },
+  twitter: { card: "summary_large_image", title: SITE_TITLE },
 };
 
 export const viewport: Viewport = {
