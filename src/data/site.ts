@@ -1,6 +1,6 @@
 import pages from "./pages.json";
 
-export type Slice = { src: string; w: number; h: number };
+export type Slice = { src: string; w: number; h: number; v: string };
 export type PageData = { width: number; height: number; slices: Slice[] };
 
 const pageData = pages as Record<string, PageData>;

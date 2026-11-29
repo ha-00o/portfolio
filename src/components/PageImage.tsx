@@ -15,14 +15,16 @@ export default function PageImage({
   alt: string;
   priority?: boolean;
 }) {
-  const set = (ext: string) => `${slice.src}-1440.${ext} 1440w, ${slice.src}-2880.${ext} 2880w`;
+  // ?v= 는 이미지 내용이 바뀌면 같이 바뀌어서, 브라우저가 저장해 둔 옛날 그림 대신 새 그림을 받게 한다
+  const url = (w: number, ext: string) => `${slice.src}-${w}.${ext}?v=${slice.v}`;
+  const set = (ext: string) => `${url(1440, ext)} 1440w, ${url(2880, ext)} 2880w`;
   return (
     <picture>
       <source type="image/avif" srcSet={set("avif")} sizes="100vw" />
       <source type="image/webp" srcSet={set("webp")} sizes="100vw" />
       <img
         className="page-img"
-        src={`${slice.src}-1440.webp`}
+        src={url(1440, "webp")}
         width={slice.w}
         height={slice.h}
         alt={alt}

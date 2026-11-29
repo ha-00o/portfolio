@@ -7,7 +7,7 @@
 - 각 조각을 2880px, 1440px 두 너비로 AVIF(q65) + WebP(q85)로 저장한다.
 - 크롭하지 않고 원본 비율 그대로 저장, 조각들을 세로로 이어 붙이면 원본과 같다.
 """
-import fitz, json, os, sys
+import fitz, hashlib, json, os, sys
 import numpy as np
 from PIL import Image
 
@@ -76,8 +76,10 @@ for group, name, rel in JOBS:
             base = os.path.join(outdir, f"{i:02d}-{w}")
             im.save(base + ".avif", "AVIF", quality=65, speed=4)
             im.save(base + ".webp", "WEBP", quality=85, method=6)
+        # v: 이미지 내용이 바뀌면 같이 바뀌는 번호. 주소 끝에 붙여서 브라우저가 옛날 그림을 쓰지 않게 한다
+        v = hashlib.md5(open(os.path.join(outdir, f"{i:02d}-{WIDTHS[0]}.webp"), "rb").read()).hexdigest()[:8]
         slices.append({"src": f"/{group}/{name}/{i:02d}", "w": WIDTHS[0], "h": big.height,
-                       "y": round(y0 / r.height, 5)})
+                       "y": round(y0 / r.height, 5), "v": v})
     manifest[name] = {"width": r.width, "height": r.height, "slices": slices}
     hs = [round(b - a) for a, b in zip(bounds, bounds[1:])]
     print(name, len(slices), "slices, heights:", hs, flush=True)

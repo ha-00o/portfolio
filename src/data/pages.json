@@ -7,7 +7,8 @@
     "src": "/home/home/00",
     "w": 2880,
     "h": 2135,
-    "y": 0.0
+    "y": 0.0,
+    "v": "54bc2a38"
    }
   ]
  },
@@ -19,7 +20,8 @@
     "src": "/home/about/00",
     "w": 2880,
     "h": 1620,
-    "y": 0.0
+    "y": 0.0,
+    "v": "4d4cdeb9"
    }
   ]
  },
@@ -31,7 +33,8 @@
     "src": "/home/profile/00",
     "w": 2880,
     "h": 1620,
-    "y": 0.0
+    "y": 0.0,
+    "v": "bf0f8498"
    }
   ]
  },
@@ -43,7 +46,8 @@
     "src": "/home/index/00",
     "w": 2880,
     "h": 1620,
-    "y": 0.0
+    "y": 0.0,
+    "v": "70554499"
    }
   ]
  },
@@ -55,79 +59,92 @@
     "src": "/projects/medi-for-u/00",
     "w": 2880,
     "h": 5253,
-    "y": 0.0
+    "y": 0.0,
+    "v": "94e2dc4b"
    },
    {
     "src": "/projects/medi-for-u/01",
     "w": 2880,
     "h": 5061,
-    "y": 0.08461
+    "y": 0.08461,
+    "v": "787e89ba"
    },
    {
     "src": "/projects/medi-for-u/02",
     "w": 2880,
     "h": 5055,
-    "y": 0.16612
+    "y": 0.16612,
+    "v": "fb6f833b"
    },
    {
     "src": "/projects/medi-for-u/03",
     "w": 2880,
     "h": 5064,
-    "y": 0.24754
+    "y": 0.24754,
+    "v": "ee8936d5"
    },
    {
     "src": "/projects/medi-for-u/04",
     "w": 2880,
     "h": 4743,
-    "y": 0.3291
+    "y": 0.3291,
+    "v": "682d251d"
    },
    {
     "src": "/projects/medi-for-u/05",
     "w": 2880,
     "h": 4905,
-    "y": 0.40549
+    "y": 0.40549,
+    "v": "3268d309"
    },
    {
     "src": "/projects/medi-for-u/06",
     "w": 2880,
     "h": 5148,
-    "y": 0.48449
+    "y": 0.48449,
+    "v": "d62de177"
    },
    {
     "src": "/projects/medi-for-u/07",
     "w": 2880,
     "h": 4863,
-    "y": 0.5674
+    "y": 0.5674,
+    "v": "3c23dba8"
    },
    {
     "src": "/projects/medi-for-u/08",
     "w": 2880,
     "h": 4707,
-    "y": 0.64573
+    "y": 0.64573,
+    "v": "d82605d9"
    },
    {
     "src": "/projects/medi-for-u/09",
     "w": 2880,
     "h": 4362,
-    "y": 0.72154
+    "y": 0.72154,
+    "v": "8660b609"
    },
    {
     "src": "/projects/medi-for-u/10",
     "w": 2880,
     "h": 3549,
-    "y": 0.7918
+    "y": 0.7918,
+    "v": "6d834514"
    },
    {
     "src": "/projects/medi-for-u/11",
     "w": 2880,
     "h": 4878,
-    "y": 0.84896
+    "y": 0.84896,
+    "v": "d389365d"
    },
    {
     "src": "/projects/medi-for-u/12",
     "w": 2880,
     "h": 4500,
-    "y": 0.92752
+    "y": 0.92752,
+    "v": "a2624bf7"
    }
   ]
  },
@@ -139,109 +156,127 @@
     "src": "/projects/korean-consumer/00",
     "w": 2880,
     "h": 4202,
-    "y": 0.0
+    "y": 0.0,
+    "v": "aeaa7bbc"
    },
    {
     "src": "/projects/korean-consumer/01",
     "w": 2880,
     "h": 5134,
-    "y": 0.04911
+    "y": 0.04911,
+    "v": "c7283bc2"
    },
    {
     "src": "/projects/korean-consumer/02",
     "w": 2880,
     "h": 4617,
-    "y": 0.10911
+    "y": 0.10911,
+    "v": "0bdd873a"
    },
    {
     "src": "/projects/korean-consumer/03",
     "w": 2880,
     "h": 4247,
-    "y": 0.16306
+    "y": 0.16306,
+    "v": "d95cfab4"
    },
    {
     "src": "/projects/korean-consumer/04",
     "w": 2880,
     "h": 5078,
-    "y": 0.21269
+    "y": 0.21269,
+    "v": "87a9433b"
    },
    {
     "src": "/projects/korean-consumer/05",
     "w": 2880,
     "h": 4694,
-    "y": 0.27203
+    "y": 0.27203,
+    "v": "8ac85aee"
    },
    {
     "src": "/projects/korean-consumer/06",
     "w": 2880,
     "h": 4942,
-    "y": 0.32688
+    "y": 0.32688,
+    "v": "3e88f02c"
    },
    {
     "src": "/projects/korean-consumer/07",
     "w": 2880,
     "h": 4483,
-    "y": 0.38463
+    "y": 0.38463,
+    "v": "a2a9abbe"
    },
    {
     "src": "/projects/korean-consumer/08",
     "w": 2880,
     "h": 5241,
-    "y": 0.43702
+    "y": 0.43702,
+    "v": "cc400d05"
    },
    {
     "src": "/projects/korean-consumer/09",
     "w": 2880,
     "h": 3413,
-    "y": 0.49826
+    "y": 0.49826,
+    "v": "fdfffd26"
    },
    {
     "src": "/projects/korean-consumer/10",
     "w": 2880,
     "h": 5320,
-    "y": 0.53815
+    "y": 0.53815,
+    "v": "a77d70be"
    },
    {
     "src": "/projects/korean-consumer/11",
     "w": 2880,
     "h": 5324,
-    "y": 0.60032
+    "y": 0.60032,
+    "v": "fbaa3dff"
    },
    {
     "src": "/projects/korean-consumer/12",
     "w": 2880,
     "h": 5323,
-    "y": 0.66253
+    "y": 0.66253,
+    "v": "5d8bc591"
    },
    {
     "src": "/projects/korean-consumer/13",
     "w": 2880,
     "h": 4682,
-    "y": 0.72474
+    "y": 0.72474,
+    "v": "06439110"
    },
    {
     "src": "/projects/korean-consumer/14",
     "w": 2880,
     "h": 5320,
-    "y": 0.77945
+    "y": 0.77945,
+    "v": "57d0233c"
    },
    {
     "src": "/projects/korean-consumer/15",
     "w": 2880,
     "h": 5324,
-    "y": 0.84163
+    "y": 0.84163,
+    "v": "fbaa3dff"
    },
    {
     "src": "/projects/korean-consumer/16",
     "w": 2880,
     "h": 5323,
-    "y": 0.90383
+    "y": 0.90383,
+    "v": "5d8bc591"
    },
    {
     "src": "/projects/korean-consumer/17",
     "w": 2880,
     "h": 2906,
-    "y": 0.96604
+    "y": 0.96604,
+    "v": "1fa25e8c"
    }
   ]
  },
@@ -253,37 +288,43 @@
     "src": "/projects/design-dept/00",
     "w": 2880,
     "h": 5370,
-    "y": 0.0
+    "y": 0.0,
+    "v": "7a912985"
    },
    {
     "src": "/projects/design-dept/01",
     "w": 2880,
     "h": 4266,
-    "y": 0.20132
+    "y": 0.20132,
+    "v": "2f6857ec"
    },
    {
     "src": "/projects/design-dept/02",
     "w": 2880,
     "h": 5208,
-    "y": 0.36125
+    "y": 0.36125,
+    "v": "ecc6f240"
    },
    {
     "src": "/projects/design-dept/03",
     "w": 2880,
     "h": 4050,
-    "y": 0.55649
+    "y": 0.55649,
+    "v": "9006ce36"
    },
    {
     "src": "/projects/design-dept/04",
     "w": 2880,
     "h": 2472,
-    "y": 0.70832
+    "y": 0.70832,
+    "v": "dbf29727"
    },
    {
     "src": "/projects/design-dept/05",
     "w": 2880,
     "h": 5309,
-    "y": 0.80099
+    "y": 0.80099,
+    "v": "a7bf39fd"
    }
   ]
  },
@@ -295,19 +336,22 @@
     "src": "/projects/graphic-designs/00",
     "w": 2880,
     "h": 4533,
-    "y": 0.0
+    "y": 0.0,
+    "v": "8a5fbcae"
    },
    {
     "src": "/projects/graphic-designs/01",
     "w": 2880,
     "h": 3972,
-    "y": 0.45588
+    "y": 0.45588,
+    "v": "6a4b1616"
    },
    {
     "src": "/projects/graphic-designs/02",
     "w": 2880,
     "h": 1439,
-    "y": 0.85533
+    "y": 0.85533,
+    "v": "d8089007"
    }
   ]
  }
