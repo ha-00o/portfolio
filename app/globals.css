@@ -1,0 +1,59 @@
+:root {
+  --green: #587642;
+  /* Figma 1920px 기준 22px 글자, 57px 헤더 */
+  --header-font: clamp(13px, 1.146vw, 22px);
+  --header-height: calc(var(--header-font) * 1.69 + 20px);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding-top: var(--header-height);
+  background: #fff;
+  color: #000;
+  font-family: var(--font-maruburi), serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+
+/* 헤더에 가려지지 않게, 섹션으로 스크롤할 때 헤더 높이만큼 띄운다 */
+section[id] {
+  scroll-margin-top: var(--header-height);
+}
+
+/* PDF 페이지 이미지: 화면 너비에 꽉 차게 */
+.page-image {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* PDF를 받기 전까지 쓰는 임시 칸 */
+.placeholder {
+  min-height: calc(100vh - var(--header-height));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f3f3f3;
+  border-bottom: 1px dashed #ccc;
+  color: #888;
+  font-size: 20px;
+}

@@ -1,0 +1,90 @@
+/* 값은 Figma(1920px 기준)에서 가져왔다. 화면이 작아지면 비율대로 줄어든다. */
+.header {
+  position: fixed;
+  inset: 0 0 auto 0;
+  z-index: 100;
+  height: var(--header-height);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 0 clamp(16px, 2.5vw, 48px);
+  background: #fff;
+  border-bottom: 1px solid #000;
+  font-size: var(--header-font);
+  line-height: 1.69;
+  white-space: nowrap;
+}
+
+.left {
+  display: flex;
+  align-items: center;
+  gap: clamp(16px, 4.64vw, 89px); /* Figma: 89px */
+}
+
+.logo {
+  font-weight: 700;
+}
+
+.item {
+  font-weight: 300;
+  color: #000;
+}
+
+.contents {
+  position: relative;
+  /* 헤더 바닥까지 마우스가 닿아도 메뉴가 닫히지 않도록 영역을 늘린다 */
+  align-self: stretch;
+  display: flex;
+  align-items: center;
+}
+
+.contents[data-open="true"] > .item {
+  color: #b8b8b8; /* 열렸을 때 Contents 글자는 회색 */
+}
+
+.dropdown {
+  display: none;
+  position: absolute;
+  top: calc(100% + 1px); /* 헤더 아래 선 바로 밑 */
+  left: -12px;
+  min-width: 140px;
+  height: calc(var(--header-font) * 11.64); /* Figma: 256px (22px 기준) */
+  margin: 0;
+  padding: 0 12px;
+  list-style: none;
+  flex-direction: column;
+  justify-content: space-between;
+  background: rgba(255, 255, 255, 0.4);
+  border-radius: 0 0 5px 5px;
+  font-weight: 300;
+}
+
+.contents[data-open="true"] .dropdown {
+  display: flex;
+}
+
+.dropdown a:hover,
+.dropdown a:focus-visible {
+  color: var(--green);
+}
+
+.title {
+  margin: 0;
+  font-weight: 700;
+  color: var(--green);
+  text-align: right;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* 휴대폰: 제목은 작게 줄이고, 공간이 부족하면 말줄임표로 */
+@media (max-width: 640px) {
+  .title {
+    font-size: 0.8em;
+    min-width: 0;
+  }
+  .logo {
+    display: none;
+  }
+}
